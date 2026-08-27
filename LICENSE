@@ -1,0 +1,39 @@
+Rahsoo.DBM Proprietary Software License
+
+Copyright (c) 2026 Rabin Hoshmand Sorin (Rahsoo)
+
+All rights reserved.
+
+Rahsoo.DBM, including its compiled binaries, installers,
+documentation, associated materials, and related software,
+is proprietary software owned by Rabin Hoshmand Sorin (Rahsoo).
+
+Unless expressly authorized in writing by the copyright holder,
+no permission is granted to:
+
+- copy or reproduce the software;
+- modify or create derivative works from the software;
+- redistribute or republish the software or its components;
+- sublicense, sell, rent, lease, or otherwise commercially exploit
+  the software;
+- reverse engineer, decompile, disassemble, or attempt to derive
+  the source code of the software.
+
+Users are permitted to install and use the officially distributed
+Rahsoo.DBM binaries for their intended purpose, subject to the
+terms of this license.
+
+The source code of Rahsoo.DBM is not included with public releases
+and remains proprietary.
+
+Third-party components included with Rahsoo.DBM remain subject to
+their respective licenses and copyright notices.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
